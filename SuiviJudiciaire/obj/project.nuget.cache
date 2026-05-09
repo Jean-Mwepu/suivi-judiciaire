@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "SNdrf49aKzI=",
+  "success": true,
+  "projectFilePath": "E:\\JEAN\\project\\ProjetPOO\\SuiviJudiciaire\\SuiviJudiciaire\\SuiviJudiciaire.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CIB\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\fontawesome.sharp\\6.6.0\\fontawesome.sharp.6.6.0.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\google.protobuf\\3.32.0\\google.protobuf.3.32.0.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\k4os.compression.lz4\\1.3.8\\k4os.compression.lz4.1.3.8.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\k4os.compression.lz4.streams\\1.3.8\\k4os.compression.lz4.streams.1.3.8.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\k4os.hash.xxhash\\1.0.8\\k4os.hash.xxhash.1.0.8.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\mysql.data\\9.7.0\\mysql.data.9.7.0.nupkg.sha512",
+    "C:\\Users\\CIB\\.nuget\\packages\\zstdsharp.port\\0.8.6\\zstdsharp.port.0.8.6.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "E:\\JEAN\\project\\ProjetPOO\\SuiviJudiciaire\\SuiviJudiciaire\\SuiviJudiciaire.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\JEAN\\project\\ProjetPOO\\SuiviJudiciaire\\SuiviJudiciaire\\SuiviJudiciaire.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
